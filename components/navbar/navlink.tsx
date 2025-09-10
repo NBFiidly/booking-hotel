@@ -12,7 +12,7 @@ const Navlink = () => {
         onClick={() => setOpen(!open)}
         className="inline-flex items-center p-2 justify-center text-sm text-gray-500 rounded-md md:hidden hover:bg-gray-100"
       >
-        {!open ? <IoMenu className="size-6" /> : <IoClose className="size-6" />}
+        {!open ? <IoMenu className="size-8" /> : <IoClose className="size-8" />}
       </button>
       <div
         className={clsx("w-full md:block md:w-auto", {
@@ -23,7 +23,7 @@ const Navlink = () => {
           <li>
             <Link
               href="/"
-              className="block py-2 px-3 text-gray-800 hover:bg-gray-100 rounded-sm md:hover:bg-transparent md:p-0"
+              className="block py-2 px-3 text-gray-800 hover:bg-gray-100 rounded-sm md:hover:bg-transparent md:p-0" 
             >
               Home
             </Link>

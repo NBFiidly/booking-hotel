@@ -1,6 +1,6 @@
 import type { Metadata } from "next";
 import { Raleway } from "next/font/google";
-import Navbar from "./components/navbar/navbar";
+import Navbar from "@/components/navbar/navbar";
 import "./globals.css";
 
 const raleway = Raleway({

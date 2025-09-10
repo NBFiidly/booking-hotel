@@ -1,6 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
-import Navlink from "@/app/components/navbar/navlink";
+import Navlink from "@/components/navbar/navlink";
 const Navbar = () => {
   return (
     <div className="fixed top-0 w-full bg-white shadow-sm z-20">
